@@ -1,0 +1,55 @@
+.sellers-container {
+  padding: 20px;
+  background-color: #f5f6fa;
+  min-height: 100vh;
+}
+
+.sellers-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+.sellers-table th,
+.sellers-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.sellers-table th {
+  background-color: #0984e3;
+  color: #fff;
+}
+
+.sellers-table tr:hover {
+  background-color: #dfe6e9;
+}
+
+.action-btn {
+  padding: 6px 10px;
+  margin-right: 5px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.edit-btn { background-color: #00b894; color: #fff; }
+.edit-btn:hover { background-color: #019874; }
+
+.delete-btn { background-color: #d63031; color: #fff; }
+.delete-btn:hover { background-color: #c0392b; }
+
+.approve-btn { background-color: #0984e3; color: #fff; }
+.approve-btn:hover { background-color: #0652dd; }
+
+@media (max-width: 768px) {
+  .sellers-table th, .sellers-table td { padding: 10px; }
+  .action-btn { font-size: 11px; padding: 5px 8px; }
+}
